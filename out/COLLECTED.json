@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-06T03:54:39+00:00",
+ "collected": "2026-12-07T04:16:07+00:00",
  "source": "global-pulse open-license collector (visit-g2 pattern)",
  "datasets": {
   "wb_series": {
@@ -34,7 +34,7 @@
    "outputs": {
     "sanction_events.json": {
      "bytes": 34211,
-     "sha256": "83b711755462c4551e5f15ac4a58b0809fbb41bbacb5feb83467d0665d23bb2b"
+     "sha256": "5444517436c41708750ae2354ac99a70f653304d1a8d1f1256aee3df148ea4aa"
     }
    }
   },
@@ -45,8 +45,8 @@
    "title": "地震 · USGS",
    "outputs": {
     "quakes.json": {
-     "bytes": 84137,
-     "sha256": "f2690ba2112f93650c1e795f785c3aecc56dade47f4f9538737a830375e63c25"
+     "bytes": 78578,
+     "sha256": "c3af325236b1d6ed1c99731b91f29429aa275596f8a45016d11f26ae7dc568bd"
     }
    }
   },
@@ -57,8 +57,8 @@
    "title": "火点 24h · NASA FIRMS",
    "outputs": {
     "fires.json": {
-     "bytes": 171086,
-     "sha256": "bd2b76e0098e4cb50307412fff380fad77b44308da587f7094f0a51b5c3af242"
+     "bytes": 173067,
+     "sha256": "a59fcc4f0c369b7e74f7666c9ebeb91bf3a62ec659d1cecf4f70ec5d017db610"
     }
    }
   },
@@ -69,8 +69,8 @@
    "title": "极光 · NOAA SWPC",
    "outputs": {
     "aurora.json": {
-     "bytes": 102183,
-     "sha256": "a36492d2846d8c445166c8f7ef4471e04ce0935d81979b855437d617f9b5f13d"
+     "bytes": 26677,
+     "sha256": "6f8281960ab996efda88866f1ca5509813c7e3d2ac20be903124556e860925d1"
     }
    }
   },
@@ -81,12 +81,12 @@
    "title": "台风轨迹 · NOAA IBTrACS",
    "outputs": {
     "storms.json": {
-     "bytes": 4308,
-     "sha256": "d9f836037da1696dfa2de62221299bc3131c6478c477c1bdffad2db7e501dcdd"
+     "bytes": 2742,
+     "sha256": "c9e55e73bef0ed3e4bc5f26d4aea7c24eb999552d6e0907954baa1312279ee4e"
     },
     "storms_daily.json": {
-     "bytes": 233589,
-     "sha256": "cda840698cd2a3e4850c95830e1ccda04d3c8bcb5b0294150e8ca568417186db"
+     "bytes": 234561,
+     "sha256": "02ee05ec48f96ca20a606e93cb7638a72cf4466d015c93ce54468919400979c3"
     }
    }
   },
@@ -97,8 +97,8 @@
    "title": "空间天气 · NOAA SWPC",
    "outputs": {
     "spaceweather.json": {
-     "bytes": 2259,
-     "sha256": "2f0328dc59a005613b08dc07bc1932c2873cd120dcc0db236c4ee29362dd278f"
+     "bytes": 2302,
+     "sha256": "ead0115fe08101de9f3cc22ec49154db2f8e207d9fe565d05fecf664919c9c68"
     }
    }
   },
