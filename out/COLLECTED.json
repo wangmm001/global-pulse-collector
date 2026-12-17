@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-16T10:10:45+00:00",
+ "collected": "2026-12-17T03:12:20+00:00",
  "source": "global-pulse open-license collector (visit-g2 pattern)",
  "datasets": {
   "wb_series": {
@@ -33,8 +33,8 @@
    "title": "制裁行动 2025– · OFAC",
    "outputs": {
     "sanction_events.json": {
-     "bytes": 34742,
-     "sha256": "ea470a0d1d61b2c857a3cdcd3146e0f92de757ed7cb74cbb0d99958c09a3b9bb"
+     "bytes": 34946,
+     "sha256": "49001a5bf443b6e97f6511af84a3784cf2f7703e79fe762a2b24f766dd5d2509"
     }
    }
   },
@@ -45,8 +45,8 @@
    "title": "地震 · USGS",
    "outputs": {
     "quakes.json": {
-     "bytes": 64557,
-     "sha256": "7edefdb635c17bfb021318ba0d5a428ad3ec76ae4d9d04ec3e8015473605ed81"
+     "bytes": 66339,
+     "sha256": "5fa01b7b5cf4ed9e3dc6930615b710c83c46abbadfb13a9e87667f9ca10b44bb"
     }
    }
   },
@@ -57,8 +57,8 @@
    "title": "火点 24h · NASA FIRMS",
    "outputs": {
     "fires.json": {
-     "bytes": 170420,
-     "sha256": "90ba20b7eae948775f27ab9878833b690f0859475b6b831fb620236937047029"
+     "bytes": 168605,
+     "sha256": "4d84ab3c9375c76026fcb9f58efa09158bd950c3e5fe8ffa89b407a6439249a5"
     }
    }
   },
@@ -69,8 +69,8 @@
    "title": "极光 · NOAA SWPC",
    "outputs": {
     "aurora.json": {
-     "bytes": 86049,
-     "sha256": "87e3ba63c1726279f483986f82d1bc34430d0934714f9c06d9ae24d7b36a7300"
+     "bytes": 65872,
+     "sha256": "f9b7afe95f92ecbd8a1db4c0b8790d88a26313661d74476d47f48cca7fd40c7b"
     }
    }
   },
@@ -97,8 +97,8 @@
    "title": "空间天气 · NOAA SWPC",
    "outputs": {
     "spaceweather.json": {
-     "bytes": 2120,
-     "sha256": "f9abac103795336f9b862106b1f371715f5a5c119e2fabc37843fdd4a2e23b4f"
+     "bytes": 2043,
+     "sha256": "cb46fcd24ace8e4829d3f731e06714cf55513d3fd82d52841690b198f6022804"
     }
    }
   },
