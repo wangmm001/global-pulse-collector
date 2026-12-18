@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-17T03:12:20+00:00",
+ "collected": "2026-12-18T02:11:58+00:00",
  "source": "global-pulse open-license collector (visit-g2 pattern)",
  "datasets": {
   "wb_series": {
@@ -9,8 +9,8 @@
    "title": "28 项治理/经济/基建/气候指标 · 世行直连",
    "outputs": {
     "finale/wb_series.json": {
-     "bytes": 2737604,
-     "sha256": "c805ef31d430a372bcfb3d1f833d1c494f8cd00933dc89f780cdc56cba3aca44"
+     "bytes": 2746206,
+     "sha256": "9503281281ba21a6239a35923fafec6149a70f3eab63092af1af28efbbc11d4f"
     }
    }
   },
@@ -33,8 +33,8 @@
    "title": "制裁行动 2025– · OFAC",
    "outputs": {
     "sanction_events.json": {
-     "bytes": 34946,
-     "sha256": "49001a5bf443b6e97f6511af84a3784cf2f7703e79fe762a2b24f766dd5d2509"
+     "bytes": 34976,
+     "sha256": "7f4cd57b41a37a4f136d535dd8eff7732784024d75d4be75a9bdd0bc0bf42fc1"
     }
    }
   },
@@ -45,8 +45,8 @@
    "title": "地震 · USGS",
    "outputs": {
     "quakes.json": {
-     "bytes": 66339,
-     "sha256": "5fa01b7b5cf4ed9e3dc6930615b710c83c46abbadfb13a9e87667f9ca10b44bb"
+     "bytes": 65806,
+     "sha256": "2fc3222715d06ebde26c9902dd3398f696f29ad0cb0cab1698e335e531187114"
     }
    }
   },
@@ -57,8 +57,8 @@
    "title": "火点 24h · NASA FIRMS",
    "outputs": {
     "fires.json": {
-     "bytes": 168605,
-     "sha256": "4d84ab3c9375c76026fcb9f58efa09158bd950c3e5fe8ffa89b407a6439249a5"
+     "bytes": 167325,
+     "sha256": "4411555fb2e4428233863d15b9bd067722139a252e6bae24fe85f5bca7c849ea"
     }
    }
   },
@@ -69,8 +69,8 @@
    "title": "极光 · NOAA SWPC",
    "outputs": {
     "aurora.json": {
-     "bytes": 65872,
-     "sha256": "f9b7afe95f92ecbd8a1db4c0b8790d88a26313661d74476d47f48cca7fd40c7b"
+     "bytes": 30677,
+     "sha256": "b74328aeffad7e35e441e2a0b5acb6fe9083355347ecb1c87a0291b3cd30220a"
     }
    }
   },
@@ -97,8 +97,8 @@
    "title": "空间天气 · NOAA SWPC",
    "outputs": {
     "spaceweather.json": {
-     "bytes": 2043,
-     "sha256": "cb46fcd24ace8e4829d3f731e06714cf55513d3fd82d52841690b198f6022804"
+     "bytes": 1991,
+     "sha256": "8577f422f93c7d332a681b93b4207a48297c2ebfc26a7fb94f9b0056a1ecbccd"
     }
    }
   },
