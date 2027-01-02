@@ -1,5 +1,5 @@
 {
- "collected": "2027-01-01T03:45:14+00:00",
+ "collected": "2027-01-02T03:23:18+00:00",
  "source": "global-pulse open-license collector (visit-g2 pattern)",
  "datasets": {
   "wb_series": {
@@ -34,7 +34,7 @@
    "outputs": {
     "sanction_events.json": {
      "bytes": 35102,
-     "sha256": "64ae1977d0ec34d9b4cd6ec6f8d1be1cc60141555d8d5f275688356f381d7a47"
+     "sha256": "59f81f3d7e57acedd895ef8f0d74ebae44b4fc82b6bc4feff0b308270ac4bea8"
     }
    }
   },
@@ -45,8 +45,8 @@
    "title": "地震 · USGS",
    "outputs": {
     "quakes.json": {
-     "bytes": 60019,
-     "sha256": "3c869fa4bef665f92c8d680f7d71c35cb7a9f9f11cc157cb928971c0d920e5c6"
+     "bytes": 55162,
+     "sha256": "c9e3e517a23f1b45a342fcd2f968b58fcf10fc1ebc855706b765e4ee81176cb2"
     }
    }
   },
@@ -57,8 +57,8 @@
    "title": "火点 24h · NASA FIRMS",
    "outputs": {
     "fires.json": {
-     "bytes": 166275,
-     "sha256": "07ce255a993fefaac584ea2e015c17039ca0b970334262a813ef56a1ede45846"
+     "bytes": 167823,
+     "sha256": "d5ef4d79d501cff3b7004ce32336f2bd847af812cfde93ab5e0bdfe93de5877a"
     }
    }
   },
@@ -69,8 +69,8 @@
    "title": "极光 · NOAA SWPC",
    "outputs": {
     "aurora.json": {
-     "bytes": 121422,
-     "sha256": "6662faaf99c57b3feba49be457d896680f008664966d5bba26da307a38b47621"
+     "bytes": 105887,
+     "sha256": "4a1d8617e76d66d3f9095cc53df3b7065aa821df05881e4f56d3b1876130b860"
     }
    }
   },
@@ -85,8 +85,8 @@
      "sha256": "e6461a422d978d87171ce40a5cc5708ebfec12d03f7e78b6a196e51856197ca2"
     },
     "storms_daily.json": {
-     "bytes": 239142,
-     "sha256": "d1324ee8e40937d4532b72c13f7835a576a501f0adeed6f91b87df401d224d54"
+     "bytes": 238574,
+     "sha256": "aec2f1320f93b7ecd3ae84d998ecd0a2c219b834fe16135c43904a18c7440f79"
     }
    }
   },
@@ -97,8 +97,8 @@
    "title": "空间天气 · NOAA SWPC",
    "outputs": {
     "spaceweather.json": {
-     "bytes": 2568,
-     "sha256": "7c4650f25eaa21635c083264da3d58ea0671fc26112646d5e0b9fc7b31513d68"
+     "bytes": 2765,
+     "sha256": "d882e96c0773a8a8992d9d1f5f1d4d363e77b7dee44137a7717df502d6f3c307"
     }
    }
   },
